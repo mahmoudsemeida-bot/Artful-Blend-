@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Artful Blend - Premium specialty coffee experience in London. Unique lattes, gourmet toasties, bagels & artistic vibes at Redbridge & Shoreditch.">
+    <meta name="keywords" content="coffee, London, specialty coffee, cafe, Redbridge, Shoreditch, artisan coffee, toasties, bagels, brunch">
+    <meta name="author" content="Artful Blend Coffee Shop">
+    <meta property="og:title" content="Artful Blend - More Than Coffee, It's an Experience">
+    <meta property="og:description" content="Discover specialty coffee, gourmet toasties & artistic vibes at Artful Blend London">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=Artful+Blend+Coffee">
+    <meta property="og:url" content="https://artfulblend.co.uk">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#8B4513">
+    
+    <title>Artful Blend Coffee Shop | London | Specialty Coffee & Gourmet Food</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>☕</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ============ ROOT VARIABLES ============ */
+        :root {
+            --primary: #8B4513;
+            --secondary: #D4A574;
+            --accent: #E8D5C4;
+            --dark: #2C1810;
+            --light: #FFF8F3;
+            --success: #27AE60;
+            --danger: #E74C3C;
+            --warning: #F39C12;
+            --text-primary: #2C1810;
+            --text-secondary: #666666;
+            --border-color: #E0E0E0;
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 1.5rem;
+            --spacing-lg: 2rem;
+            --spacing-xl: 3rem;
+            --spacing-2xl: 4rem;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* ============ RESET & BASE ============ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-primary);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: var(--spacing-md);
+        }
+
+        h1 { font-size: 3.5rem; color: var(--dark); }
+        h2 { font-size: 2.5rem; color: var(--dark); }
+        h3 { font-size: 1.5rem; color: var(--primary); }
+
+        p {
+            margin-bottom: var(--spacing-md);
+            color: var(--text-secondary);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--secondary);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-lg);
+        }
+
+        /* ============ BUTTONS ============ */
+        .btn {
+            display: inline-block;
+            padding: var(--spacing-sm) var(--spacing-lg);
+            border: 2px solid transparent;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(139, 69, 19, 0.2);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-small {
+            padding: var(--spacing-xs) var(--spacing-md);
+            font-size: 0.9rem;
+        }
+
+        .btn-block {
+            display: block;
+            width: 100%;
+        }
+
+        .btn-lg {
+            padding: var(--spacing-md) var(--spacing-2xl);
+            font-size: 1.1rem;
+        }
+
+        /* ============ NAVBAR ============ */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem var(--spacing-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .logo-icon {
+            font-size: 1.8rem;
+        }
+
+        .logo-text {
+            color: var(--primary);
+            font-family: var(--font-display);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-lg);
+        }
+
+        .language-selector {
+            display: flex;
+            gap: var(--spacing-xs);
+        }
+
+        .lang-btn {
+            padding: 0.4rem 0.8rem;
+            border: 1px solid var(--border-color);
+            background-color: white;
+            color: var(--text-primary);
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .lang-btn.active {
+            background-color: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .booking-btn {
+            padding: 0.6rem 1.5rem;
+            border-radius: 6px;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            background: none;
+            border: none;
+            cursor: pointer;
+            gap: 0.3rem;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--dark);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* ============ HERO SECTION ============ */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-2xl);
+            align-items: center;
+            padding: 5rem var(--spacing-lg);
+            background: linear-gradient(135deg, #FFF8F3 0%, #F5EFE7 100%);
+            min-height: 80vh;
+        }
+
+        .hero-content {
+            padding-right: var(--spacing-xl);
+        }
+
+        .hero-content h1 {
+            line-height: 1.1;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-lg);
+            color: var(--text-secondary);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+
+        .hero-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--secondary), var(--accent));
+            border-radius: 16px;
+            min-height: 400px;
+            font-size: 5rem;
+            box-shadow: 0 10px 40px rgba(139, 69, 19, 0.15);
+        }
+
+        /* ============ FEATURED SECTION ============ */
+        .featured {
+            padding: var(--spacing-2xl) var(--spacing-lg);
+            background-color: white;
+        }
+
+        .featured .container {
+            text-align: center;
+        }
+
+        .featured h2 {
+            margin-top: 0;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .featured-card {
+            background-color: var(--light);
+            border-radius: 12px;
+            padding: var(--spacing-lg);
+            text-align: center;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .featured-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 8px 24px rgba(139, 69, 19, 0.15);
+            transform: translateY(-8px);
+        }
+
+        .card-image {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .featured-card h3 {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .featured-card p {
+            font-size: 0.9rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .price {
+            display: block;
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .cta-center {
+            text-align: center;
+        }
+
+        /* ============ LOCATIONS SECTION ============ */
+        .locations {
+            padding: var(--spacing-2xl) var(--spacing-lg);
+            background-color: var(--light);
+        }
+
+        .locations .container {
+            text-align: center;
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .location-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: var(--spacing-lg);
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+        }
+
+        .location-card:hover {
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            transform: translateY(-4px);
+        }
+
+        .location-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .location-card h3 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .location-address {
+            font-weight: 500;
+            margin-bottom: var(--spacing-md);
+            color: var(--text-primary);
+        }
+
+        .location-info {
+            text-align: left;
+            margin-bottom: var(--spacing-lg);
+            padding: var(--spacing-md);
+            background-color: var(--light);
+            border-radius: 8px;
+        }
+
+        .location-info ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .location-info li {
+            padding: 0.25rem 0;
+        }
+
+        /* ============ ABOUT SECTION ============ */
+        .about {
+            padding: var(--spacing-2xl) var(--spacing-lg);
+            background-color: white;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-2xl);
+            align-items: center;
+        }
+
+        .about-text h2 {
+            margin-top: 0;
+        }
+
+        .about-features {
+            display: grid;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .feature {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+
+        .feature-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            flex-shrink: 0;
+            font-size: 1.2rem;
+        }
+
+        .about-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--secondary), var(--accent));
+            border-radius: 16px;
+            min-height: 350px;
+            font-size: 4rem;
+            box-shadow: 0 10px 40px rgba(139, 69, 19, 0.15);
+        }
+
+        /* ============ BOOKING CTA SECTION ============ */
+        .booking-cta {
+            padding: var(--spacing-2xl) var(--spacing-lg);
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            color: white;
+            text-align: center;
+        }
+
+        .booking-cta h2 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .booking-cta p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        /* ============ CONTACT SECTION ============ */
+        .contact {
+            padding: var(--spacing-2xl) var(--spacing-lg);
+            background-color: var(--light);
+        }
+
+        .contact .container {
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-top: 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .contact-info {
+            background-color: white;
+            border-radius: 12px;
+            padding: var(--spacing-lg);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-info h3 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-info p {
+            margin-bottom: var(--spacing-sm);
+            text-align: left;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .social-link:hover {
+            background-color: var(--dark);
+            transform: translateY(-3px);
+        }
+
+        /* ============ MODAL ============ */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: var(--spacing-lg);
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background-color: white;
+            border-radius: 12px;
+            padding: var(--spacing-2xl);
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            animation: slideUp 0.3s ease;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: var(--spacing-md);
+            right: var(--spacing-md);
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+
+        .modal-close:hover {
+            color: var(--primary);
+        }
+
+        /* ============ FORMS ============ */
+        .booking-form {
+            margin-top: var(--spacing-lg);
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-lg);
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: var(--spacing-sm);
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: var(--spacing-sm);
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
+        }
+
+        .form-group.checkbox {
+            display: flex;
+            gap: var(--spacing-sm);
+            align-items: center;
+        }
+
+        .form-group.checkbox input {
+            width: auto;
+            margin: 0;
+        }
+
+        .form-group.checkbox label {
+            margin-bottom: 0;
+        }
+
+        /* ============ FOOTER ============ */
+        .footer {
+            background-color: var(--dark);
+            color: white;
+            padding: var(--spacing-2xl) var(--spacing-lg);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .footer-section h4 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer-section p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: var(--spacing-lg);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 3rem var(--spacing-lg);
+                min-height: auto;
+            }
+
+            .hero-content {
+                padding-right: 0;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .nav-menu {
+                display: none;
+                position: fixed;
+                left: 0;
+                top: 70px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                padding: var(--spacing-lg) 0;
+                gap: 0;
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu li {
+                padding: var(--spacing-md) 0;
+                border-bottom: 1px solid var(--border-color);
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 480px) {
+            :root {
+                --spacing-lg: 1.2rem;
+                --spacing-xl: 1.5rem;
+            }
+
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.7rem; }
+
+            .btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+            }
+
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 0 var(--spacing-md);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(139, 69, 19, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--primary);
+            animation: spin 1s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Artful Blend</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li><a href="#menu" class="nav-link" data-i18n="nav.menu">Menu</a></li>
+                <li><a href="#locations" class="nav-link" data-i18n="nav.locations">Locations</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">About Us</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="language-selector" id="languageSelector">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="it">IT</button>
+                </div>
+                <button class="btn btn-primary booking-btn" id="bookingBtnNav" data-i18n="booking.title">Book Now</button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 data-i18n="hero.title">More Than Coffee<br>It's an Experience</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Specialty coffee, artisan food & cozy vibes in the heart of London</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="heroBookBtn" data-i18n="hero.booking">Book Your Table</button>
+                <button class="btn btn-secondary" id="heroMenuBtn" data-i18n="hero.menu">View Menu</button>
+            </div>
+        </div>
+        <div class="hero-image">☕</div>
+    </header>
+
+    <!-- ============ FEATURED SECTION ============ -->
+    <section class="featured" id="menu">
+        <div class="container">
+            <h2 data-i18n="featured.title">Our Signature Drinks & Food</h2>
+            <p class="section-subtitle" data-i18n="featured.subtitle">Crafted with passion, served with love</p>
+
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <div class="card-image">🍵</div>
+                    <h3 data-i18n="menu.lavender">Lavender Honey Latte</h3>
+                    <p data-i18n="menu.lavender_desc">Smooth espresso with lavender-infused milk & raw honey</p>
+                    <span class="price">£4.50</span>
+                    <button class="btn btn-small btn-primary" data-i18n="booking.add_order">Order Now</button>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">🍰</div>
+                    <h3 data-i18n="menu.biscoff">Biscoff Butterscotch Coffee</h3>
+                    <p data-i18n="menu.biscoff_desc">Rich espresso with biscoff & caramel drizzle</p>
+                    <span class="price">£5.00</span>
+                    <button class="btn btn-small btn-primary" data-i18n="booking.add_order">Order Now</button>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">🥐</div>
+                    <h3 data-i18n="menu.toastie">Gourmet Toastie</h3>
+                    <p data-i18n="menu.toastie_desc">Premium sourdough with artisan fillings & cheese</p>
+                    <span class="price">£8.50</span>
+                    <button class="btn btn-small btn-primary" data-i18n="booking.add_order">Order Now</button>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">🥑</div>
+                    <h3 data-i18n="menu.avocado">Avocado Toast</h3>
+                    <p data-i18n="menu.avocado_desc">Sourdough with smashed avocado & poached egg</p>
+                    <span class="price">£6.50</span>
+                    <button class="btn btn-small btn-primary" data-i18n="booking.add_order">Order Now</button>
+                </article>
+            </div>
+
+            <div class="cta-center">
+                <a href="https://www.instagram.com/artfulblendlondon/" target="_blank" class="btn btn-primary" data-i18n="featured.full_menu">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ LOCATIONS SECTION ============ -->
+    <section class="locations" id="locations">
+        <div class="container">
+            <h2 data-i18n="locations.title">Visit Us</h2>
+            <p class="section-subtitle" data-i18n="locations.subtitle">Two amazing locations in London</p>
+
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3 data-i18n="locations.redbridge">Redbridge</h3>
+                    <p class="location-address">8 Roding Lane South<br>Ilford, IG4 5NX</p>
+                    <div class="location-info">
+                        <p><strong data-i18n="locations.phone">Phone:</strong> <a href="tel:+442031498727">+44 20 3149 8727</a></p>
+                        <p><strong data-i18n="locations.hours">Hours:</strong></p>
+                        <ul>
+                            <li data-i18n="locations.weekdays">Mon-Fri: 8:00 AM - 4:00 PM</li>
+                            <li data-i18n="locations.weekend">Sat-Sun: 9:00 AM - 4:00 PM</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary" onclick="bookingModal.showModal()" data-i18n="booking.reserve">Reserve Table</button>
+                </div>
+
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3 data-i18n="locations.shoreditch">Shoreditch</h3>
+                    <p class="location-address">93 Redchurch Street<br>Shoreditch, E2 7DJ</p>
+                    <div class="location-info">
+                        <p><strong data-i18n="locations.phone">Phone:</strong> <a href="tel:+442031498727">+44 20 3149 8727</a></p>
+                        <p><strong data-i18n="locations.hours">Hours:</strong></p>
+                        <ul>
+                            <li data-i18n="locations.weekdays">Mon-Fri: 8:00 AM - 6:00 PM</li>
+                            <li data-i18n="locations.weekend">Sat-Sun: 10:00 AM - 6:00 PM</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary" onclick="bookingModal.showModal()" data-i18n="booking.reserve">Reserve Table</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 data-i18n="about.title">About Artful Blend</h2>
+                    <p data-i18n="about.intro">Founded in 2021, Artful Blend is more than just a coffee shop. We're a sanctuary for coffee lovers and creative minds seeking authentic specialty coffee and artisan food.</p>
+                    <p data-i18n="about.mission">Our mission is to serve premium specialty coffee paired with gourmet food in inspiring spaces designed for creativity and genuine connection.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <p data-i18n="about.feature1">Premium specialty coffee from independent roasters</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <p data-i18n="about.feature2">Gourmet toasties, bagels & fresh pastries</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <p data-i18n="about.feature3">Vegan & dietary-friendly options available</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <p data-i18n="about.feature4">Cozy atmosphere perfect for work or socializing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">🎨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ BOOKING CTA SECTION ============ -->
+    <section class="booking-cta">
+        <div class="container">
+            <h2 data-i18n="booking.title">Ready to Visit?</h2>
+            <p data-i18n="booking.description">Book your table now or get in touch for group reservations</p>
+            <button class="btn btn-primary btn-lg" id="bookingBtnMain" data-i18n="booking.book_now">Book Now</button>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 data-i18n="contact.title">Get in Touch</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.redbridge">Redbridge</h3>
+                    <p>📍 8 Roding Lane South, IG4 5NX</p>
+                    <p>📞 <a href="tel:+442031498727">+44 20 3149 8727</a></p>
+                    <p>🕐 Mon-Fri: 8 AM - 4 PM</p>
+                    <p>Sat-Sun: 9 AM - 4 PM</p>
+                    <a href="https://wa.me/442031498727?text=Hi%20Artful%20Blend!%20I'd%20like%20to%20make%20a%20booking" target="_blank" class="btn btn-secondary" data-i18n="contact.whatsapp">WhatsApp Us</a>
+                </div>
+
+                <div class="contact-info">
+                    <h3 data-i18n="contact.shoreditch">Shoreditch</h3>
+                    <p>📍 93 Redchurch Street, E2 7DJ</p>
+                    <p>📞 <a href="tel:+442031498727">+44 20 3149 8727</a></p>
+                    <p>🕐 Mon-Fri: 8 AM - 6 PM</p>
+                    <p>Sat-Sun: 10 AM - 6 PM</p>
+                    <a href="https://wa.me/442031498727?text=Hi%20Artful%20Blend!%20I'd%20like%20to%20make%20a%20booking" target="_blank" class="btn btn-secondary" data-i18n="contact.whatsapp">WhatsApp Us</a>
+                </div>
+
+                <div class="contact-info">
+                    <h3 data-i18n="contact.follow">Follow Us</h3>
+                    <p data-i18n="contact.social_desc">Join our community for daily inspiration and exclusive offers</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/artfulblendlondon" target="_blank" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="https://facebook.com/artfulblend" target="_blank" class="social-link" aria-label="Facebook">f</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ BOOKING MODAL ============ -->
+    <div class="modal" id="bookingModal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            
+            <h2 id="modalTitle" data-i18n="booking.title">Book Your Table</h2>
+            <p data-i18n="booking.form_desc">Fill in your details and we'll send confirmation via WhatsApp</p>
+
+            <form id="bookingForm" class="booking-form">
+                <div class="form-group">
+                    <label for="bookingName" data-i18n="form.name">Full Name *</label>
+                    <input type="text" id="bookingName" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingEmail" data-i18n="form.email">Email *</label>
+                    <input type="email" id="bookingEmail" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingPhone" data-i18n="form.phone">Phone Number *</label>
+                    <input type="tel" id="bookingPhone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingDate" data-i18n="form.date">Preferred Date *</label>
+                    <input type="date" id="bookingDate" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingTime" data-i18n="form.time">Time *</label>
+                    <input type="time" id="bookingTime" name="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingGuests" data-i18n="form.guests">Number of Guests *</label>
+                    <select id="bookingGuests" name="guests" required>
+                        <option value="">Select...</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6+ Guests</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingLocation" data-i18n="form.location">Location *</label>
+                    <select id="bookingLocation" name="location" required>
+                        <option value="">Select Location</option>
+                        <option value="Redbridge">Redbridge</option>
+                        <option value="Shoreditch">Shoreditch</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingRequests" data-i18n="form.requests">Special Requests</label>
+                    <textarea id="bookingRequests" name="requests" rows="3"></textarea>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="bookingConsent" name="consent" required>
+                    <label for="bookingConsent" data-i18n="form.consent">I agree to receive confirmation via WhatsApp</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="booking.confirm">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Artful Blend ☕</h4>
+                    <p data-i18n="footer.about">Premium specialty coffee & gourmet food in the heart of London</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.hours">Hours</h4>
+                    <p data-i18n="footer.hours_content">Mon-Fri: 8 AM - 6 PM<br>Sat-Sun: 9 AM - 6 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <p>📞 <a href="tel:+442031498727">+44 20 3149 8727</a><br>📧 hello@artfulblend.co.uk</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artful Blend Coffee Shop | <a href="#" data-i18n="footer.privacy">Privacy</a> | <a href="#" data-i18n="footer.terms">Terms</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ============ TRANSLATIONS ============
+        const translations = {
+            en: {
+                "nav.home": "Home",
+                "nav.menu": "Menu",
+                "nav.locations": "Locations",
+                "nav.about": "About Us",
+                "nav.contact": "Contact",
+                "hero.title": "More Than Coffee<br>It's an Experience",
+                "hero.subtitle": "Specialty coffee, artisan food & cozy vibes in the heart of London",
+                "hero.booking": "Book Your Table",
+                "hero.menu": "View Menu",
+                "featured.title": "Our Signature Drinks & Food",
+                "featured.subtitle": "Crafted with passion, served with love",
+                "featured.full_menu": "View Full Menu",
+                "menu.lavender": "Lavender Honey Latte",
+                "menu.lavender_desc": "Smooth espresso with lavender-infused milk & raw honey",
+                "menu.biscoff": "Biscoff Butterscotch Coffee",
+                "menu.biscoff_desc": "Rich espresso with biscoff & caramel drizzle",
+                "menu.toastie": "Gourmet Toastie",
+                "menu.toastie_desc": "Premium sourdough with artisan fillings & cheese",
+                "menu.avocado": "Avocado Toast",
+                "menu.avocado_desc": "Sourdough with smashed avocado & poached egg",
+                "locations.title": "Visit Us",
+                "locations.subtitle": "Two amazing locations in London",
+                "locations.redbridge": "Redbridge",
+                "locations.shoreditch": "Shoreditch",
+                "locations.phone": "Phone:",
+                "locations.hours": "Hours:",
+                "locations.weekdays": "Mon-Fri: 8:00 AM - 4:00 PM",
+                "locations.weekend": "Sat-Sun: 9:00 AM - 4:00 PM",
+                "about.title": "About Artful Blend",
+                "about.intro": "Founded in 2021, Artful Blend is more than just a coffee shop. We're a sanctuary for coffee lovers and creative minds.",
+                "about.mission": "Our mission is to serve specialty coffee paired with artisan food in spaces designed to inspire creativity and connection.",
+                "about.feature1": "Premium specialty coffee from independent roasters",
+                "about.feature2": "Gourmet toasties, bagels & fresh pastries",
+                "about.feature3": "Vegan & dietary-friendly options available",
+                "about.feature4": "Cozy atmosphere perfect for work or socializing",
+                "booking.title": "Book Your Table",
+                "booking.description": "Book your table now or get in touch for group reservations",
+                "booking.book_now": "Book Now",
+                "booking.reserve": "Reserve Table",
+                "booking.form_desc": "Fill in your details and we'll send confirmation via WhatsApp",
+                "booking.confirm": "Confirm Booking",
+                "booking.add_order": "Order Now",
+                "form.name": "Full Name *",
+                "form.email": "Email *",
+                "form.phone": "Phone Number *",
+                "form.date": "Preferred Date *",
+                "form.time": "Time *",
+                "form.guests": "Number of Guests *",
+                "form.location": "Location *",
+                "form.requests": "Special Requests",
+                "form.consent": "I agree to receive confirmation via WhatsApp",
+                "contact.title": "Get in Touch",
+                "contact.redbridge": "Redbridge",
+                "contact.shoreditch": "Shoreditch",
+                "contact.follow": "Follow Us",
+                "contact.social_desc": "Join our community for daily inspiration and exclusive offers",
+                "contact.whatsapp": "WhatsApp Us",
+                "footer.about": "Premium specialty coffee & gourmet food in the heart of London",
+                "footer.hours": "Hours",
+                "footer.hours_content": "Mon-Fri: 8 AM - 6 PM<br>Sat-Sun: 9 AM - 6 PM",
+                "footer.contact": "Contact",
+                "footer.privacy": "Privacy",
+                "footer.terms": "Terms"
+            },
+            fr: {
+                "nav.home": "Accueil",
+                "nav.menu": "Menu",
+                "nav.locations": "Emplacements",
+                "nav.about": "À Propos",
+                "nav.contact": "Contact",
+                "hero.title": "Plus que du Café<br>C'est une Expérience",
+                "hero.subtitle": "Café spécial, nourriture artisanale et ambiance chaleureuse au cœur de Londres",
+                "hero.booking": "Réservez Votre Table",
+                "hero.menu": "Voir le Menu",
+                "featured.title": "Nos Boissons & Plats Signature",
+                "featured.subtitle": "Préparées avec passion, servies avec amour",
+                "featured.full_menu": "Voir le Menu Complet",
+                "menu.lavender": "Latte à la Lavande et Miel",
+                "menu.lavender_desc": "Espresso lisse avec lait à la lavande et miel brut",
+                "menu.biscoff": "Café Biscoff Butterscotch",
+                "menu.biscoff_desc": "Espresso riche avec biscoff et caramel",
+                "menu.toastie": "Tartine Gourmet",
+                "menu.toastie_desc": "Pain au levain premium avec garnitures artisanales",
+                "menu.avocado": "Toast à l'Avocat",
+                "menu.avocado_desc": "Pain au levain avec avocat écrasé et œuf poché",
+                "locations.title": "Visitez-Nous",
+                "locations.subtitle": "Deux emplacements magnifiques à Londres",
+                "locations.redbridge": "Redbridge",
+                "locations.shoreditch": "Shoreditch",
+                "locations.phone": "Téléphone:",
+                "locations.hours": "Horaires:",
+                "locations.weekdays": "Lun-Ven: 8:00 - 16:00",
+                "locations.weekend": "Sam-Dim: 9:00 - 16:00",
+                "about.title": "À Propos d'Artful Blend",
+                "about.intro": "Fondée en 2021, Artful Blend est bien plus qu'un café.",
+                "about.mission": "Notre mission est de servir un café spécial avec une nourriture artisanale.",
+                "about.feature1": "Café spécial premium de torréfacteurs indépendants",
+                "about.feature2": "Tartines gourmandes, bagels et pâtisseries fraîches",
+                "about.feature3": "Options végétalienne et sans gluten disponibles",
+                "about.feature4": "Ambiance chaleureuse parfaite pour travailler ou socialiser",
+                "booking.title": "Réservez Votre Table",
+                "booking.description": "Réservez votre table maintenant ou contactez-nous",
+                "booking.book_now": "Réserver Maintenant",
+                "booking.reserve": "Réserver une Table",
+                "booking.form_desc": "Remplissez vos coordonnées et recevez une confirmation via WhatsApp",
+                "booking.confirm": "Confirmer la Réservation",
+                "booking.add_order": "Commander Maintenant",
+                "form.name": "Nom Complet *",
+                "form.email": "Email *",
+                "form.phone": "Numéro de Téléphone *",
+                "form.date": "Date Préférée *",
+                "form.time": "Heure *",
+                "form.guests": "Nombre de Convives *",
+                "form.location": "Emplacement *",
+                "form.requests": "Demandes Spéciales",
+                "form.consent": "J'accepte de recevoir la confirmation via WhatsApp",
+                "contact.title": "Contactez-Nous",
+                "contact.redbridge": "Redbridge",
+                "contact.shoreditch": "Shoreditch",
+                "contact.follow": "Suivez-Nous",
+                "contact.social_desc": "Rejoignez notre communauté pour des inspirations quotidiennes",
+                "contact.whatsapp": "Contactez-Nous sur WhatsApp",
+                "footer.about": "Café spécial premium et nourriture gourmet au cœur de Londres",
+                "footer.hours": "Horaires",
+                "footer.hours_content": "Lun-Ven: 8h - 18h<br>Sam-Dim: 9h - 18h",
+                "footer.contact": "Contact",
+                "footer.privacy": "Confidentialité",
+                "footer.terms": "Conditions"
+            },
+            it: {
+                "nav.home": "Home",
+                "nav.menu": "Menu",
+                "nav.locations": "Locations",
+                "nav.about": "Chi Siamo",
+                "nav.contact": "Contatti",
+                "hero.title": "Più del Caffè<br>È un'Esperienza",
+                "hero.subtitle": "Caffè speciale, cibo artigianale e atmosfera accogliente nel cuore di Londra",
+                "hero.booking": "Prenota il Tuo Tavolo",
+                "hero.menu": "Visualizza il Menu",
+                "featured.title": "Le Nostre Bevande & Piatti Signature",
+                "featured.subtitle": "Preparate con passione, servite con amore",
+                "featured.full_menu": "Visualizza il Menu Completo",
+                "menu.lavender": "Latte alla Lavanda e Miele",
+                "menu.lavender_desc": "Espresso liscio con latte infuso di lavanda e miele grezzo",
+                "menu.biscoff": "Caffè Biscoff Butterscotch",
+                "menu.biscoff_desc": "Espresso ricco con biscoff e caramello",
+                "menu.toastie": "Tartina Gourmet",
+                "menu.toastie_desc": "Pane al lievito madre premium con ripieni artigianali",
+                "menu.avocado": "Toast all'Avocado",
+                "menu.avocado_desc": "Pane al lievito madre con avocado schiacciato e uovo affogato",
+                "locations.title": "Visitaci",
+                "locations.subtitle": "Due meravigliosi location a Londra",
+                "locations.redbridge": "Redbridge",
+                "locations.shoreditch": "Shoreditch",
+                "locations.phone": "Telefono:",
+                "locations.hours": "Orari:",
+                "locations.weekdays": "Lun-Ven: 8:00 - 16:00",
+                "locations.weekend": "Sab-Dom: 9:00 - 16:00",
+                "about.title": "Chi Siamo - Artful Blend",
+                "about.intro": "Fondata nel 2021, Artful Blend è più di un semplice caffè.",
+                "about.mission": "La nostra missione è servire caffè speciale con cibo artigianale.",
+                "about.feature1": "Caffè speciale premium da torrefattori indipendenti",
+                "about.feature2": "Tartine gourmet, bagel e dolcetti freschi",
+                "about.feature3": "Opzioni vegane e senza glutine disponibili",
+                "about.feature4": "Atmosfera accogliente perfetta per lavorare o socializzare",
+                "booking.title": "Prenota il Tuo Tavolo",
+                "booking.description": "Prenota il tuo tavolo ora o contattaci",
+                "booking.book_now": "Prenota Ora",
+                "booking.reserve": "Prenota un Tavolo",
+                "booking.form_desc": "Compila i tuoi dati e riceverai una conferma via WhatsApp",
+                "booking.confirm": "Conferma Prenotazione",
+                "booking.add_order": "Ordina Ora",
+                "form.name": "Nome Completo *",
+                "form.email": "Email *",
+                "form.phone": "Numero di Telefono *",
+                "form.date": "Data Preferita *",
+                "form.time": "Ora *",
+                "form.guests": "Numero di Ospiti *",
+                "form.location": "Indirizzo *",
+                "form.requests": "Richieste Speciali",
+                "form.consent": "Accetto di ricevere la conferma tramite WhatsApp",
+                "contact.title": "Contattaci",
+                "contact.redbridge": "Redbridge",
+                "contact.shoreditch": "Shoreditch",
+                "contact.follow": "Seguici",
+                "contact.social_desc": "Unisciti alla nostra comunità per inspirazioni quotidiane",
+                "contact.whatsapp": "Contattaci su WhatsApp",
+                "footer.about": "Caffè speciale premium e cibo gourmet nel cuore di Londra",
+                "footer.hours": "Orari",
+                "footer.hours_content": "Lun-Ven: 8:00 - 18:00<br>Sab-Dom: 9:00 - 18:00",
+                "footer.contact": "Contatti",
+                "footer.privacy": "Privacy",
+                "footer.terms": "Termini"
+            }
+        };
+
+        // ============ TRANSLATION SYSTEM ============
+        function translate(key, lang = 'en') {
+            return translations[lang]?.[key] || translations['en'][key] || key;
+        }
+
+        function updatePageTranslations(lang) {
+            document.documentElement.lang = lang;
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                const text = translate(key, lang);
+                element.innerHTML = text;
+            });
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+            });
+            localStorage.setItem('preferredLanguage', lang);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('preferredLanguage') || 'en';
+            updatePageTranslations(savedLang);
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    updatePageTranslations(btn.getAttribute('data-lang'));
+                });
+            });
+        });
+
+        // ============ BOOKING MODAL ============
+        const bookingModal = {
+            modal: document.getElementById('bookingModal'),
+            showModal() {
+                this.modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            },
+            hideModal() {
+                this.modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            },
+            init() {
+                document.getElementById('modalClose').addEventListener('click', () => this.hideModal());
+                this.modal.addEventListener('click', (e) => {
+                    if (e.target === this.modal) this.hideModal();
+                });
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && this.modal.classList.contains('active')) {
+                        this.hideModal();
+                    }
+                });
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            bookingModal.init();
+
+            ['heroBookBtn', 'bookingBtnNav', 'bookingBtnMain'].forEach(id => {
+                document.getElementById(id)?.addEventListener('click', () => bookingModal.showModal());
+            });
+
+            // Set min date
+            const dateInput = document.getElementById('bookingDate');
+            if (dateInput) {
+                dateInput.setAttribute('min', new Date().toISOString().split('T')[0]);
+            }
+
+            // Form submission
+            document.getElementById('bookingForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const formData = {
+                    name: document.getElementById('bookingName').value,
+                    email: document.getElementById('bookingEmail').value,
+                    phone: document.getElementById('bookingPhone').value,
+                    date: document.getElementById('bookingDate').value,
+                    time: document.getElementById('bookingTime').value,
+                    guests: document.getElementById('bookingGuests').value,
+                    location: document.getElementById('bookingLocation').value,
+                    requests: document.getElementById('bookingRequests').value || 'None'
+                };
+
+                const message = `🎉 *ARTFUL BLEND BOOKING*\n\n*Name:* ${formData.name}\n*Email:* ${formData.email}\n*Phone:* ${formData.phone}\n*Date:* ${formData.date}\n*Time:* ${formData.time}\n*Guests:* ${formData.guests}\n*Location:* ${formData.location}\n*Special Requests:* ${formData.requests}\n\nThank you! ☕`;
+
+                const whatsappUrl = `https://wa.me/442031498727?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+
+                document.getElementById('bookingForm').reset();
+                bookingModal.hideModal();
+            });
+        });
+
+        // ============ NAVIGATION ============
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('navMenu');
+
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
